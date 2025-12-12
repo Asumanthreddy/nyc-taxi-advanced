@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+models/
+outputs/
+taxi_trip_predictions_large.csv
+.ipynb_checkpoints
+.DS_Store
